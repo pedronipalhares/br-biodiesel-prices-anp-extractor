@@ -1,0 +1,26 @@
+{
+  "name": "Brazil · Biodiesel prices ANP",
+  "hosts": [
+    "www.gov.br"
+  ],
+  "credentials": [],
+  "steps": [
+    {
+      "name": "br_biodiesel_prices_anp",
+      "args": [],
+      "env": {},
+      "credentials": [],
+      "outputs": {
+        "datasets": [
+          "BR_BIODIESEL_PRICE.csv",
+          "BR_BIODIESEL_PRICES_WEEKLY.csv",
+          "BR_BIODIESEL_PRICE_MID_WEST.csv",
+          "BR_BIODIESEL_PRICE_SOUTH.csv",
+          "BR_DIESEL_PRICES_WEEKLY.csv"
+        ],
+        "assets": []
+      },
+      "required": []
+    }
+  ]
+}
